@@ -1,0 +1,4 @@
+[tools]
+node        = "24.12.0"
+opentofu    = "1.10.7"
+terragrunt  = "0.99.4"
